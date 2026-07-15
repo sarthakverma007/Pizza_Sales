@@ -67,27 +67,6 @@ pizza_types: Contains the name, category (e.g., Classic, Supreme, Veggie, Chicke
 - Revenue by Pizza Size
 - Monthly Sales
 
-# How to Run
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/sarthakverma007/Pizza-Sales-SQL.git
-```
-
-2. Open MySQL Workbench.
-
-3. Create a database.
-
-```sql
-CREATE DATABASE pizza_sales;
-USE pizza_sales;
-```
-
-4. Import all CSV files into their respective tables.
-
-5. Execute the SQL scripts.
-
 # Skills Demonstrated
 
 - SQL Query Writing
